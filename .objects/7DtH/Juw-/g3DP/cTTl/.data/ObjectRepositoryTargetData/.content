@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xqX5y4YA2E-uyc6LG_euAQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="46a30cc2-2811-4bd0-a48d-320292185851" CvElementArea="52, 140, 15, 15" CvType="CloseButton" DesignTimeRectangle="52, 140, 15, 15" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='FNUDO*' idx='15' title='none' /&gt;&lt;wnd cls='Button' /&gt;" Guid="9d8c955f-8074-414b-9cb1-651d797756a9" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Folha - Versão: 10.6A-01 - 09 - [Extrato Mensal]' /&gt;&lt;wnd cls='FNWND*' title='Extrato Mensal' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="575177c9796815319c80929a9cea02c5.jpg" xmlns="">0KL2a9jqxFEOwiFW5WDVjuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

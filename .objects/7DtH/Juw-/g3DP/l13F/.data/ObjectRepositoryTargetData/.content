@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eGQ4ffaOcEeaOVLBXOJOaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ab05183d-f1b3-4ddd-bf87-90a8fb10ac33" CvTextArea="2, 41, 59, 11" CvTextArgument="Extrato DAS" CvType="Text" DesignTimeRectangle="1, 40, 205, 13" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Extrato DAS' role='list item' /&gt;" Guid="2b800287-78f8-4e49-9439-56c8333214b8" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='ComboLBox' idx='*' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bd5ad1d4acf8b867de4d9831163cb450.jpg" xmlns="">0TEx2vJm7MUGvtA6NgPzs_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

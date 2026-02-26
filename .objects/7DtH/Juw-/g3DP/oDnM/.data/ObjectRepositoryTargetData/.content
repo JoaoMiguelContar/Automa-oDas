@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ACYeCJ45n0uX5-MhTiiMYA" Reference="lYZn9UL8Z0W2VYthg3fu-g/oDnM3a_Yk0yng4df11NNOA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="68863051-ee20-46b8-99f2-e5b799fa2ca4" CvElementArea="164, 114, 76, 24" CvTextArea="190, 119, 22, 11" CvTextArgument="Não" CvType="Button" DesignTimeRectangle="164, 114, 75, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='7' title='&amp;amp;Não' /&gt;" Guid="74260ef7-cfac-4f08-92b6-2e8fac322a05" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='#32770' title='Fim da apuração!' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="daae07c6cec041dfdad83e2790e9aada.jpg" xmlns="">0whFwfBsYIEicG9vTa96Y8w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

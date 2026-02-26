@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Pye5-T3qYkKv0bO-kilemg" Reference="lYZn9UL8Z0W2VYthg3fu-g/evRl0hdeM0WgXg7outsd1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="680ae21c-37db-4072-b20a-a99f250b3fba" CvElementArea="565, 244, 75, 21" CvType="InputBox" DesignTimeRectangle="664, 370, 67, 21" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='PBEDIT190' idx='2' /&gt;" Guid="3a97b9b3-cf85-4a5c-abb9-868d7537d9f5" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c6f1c91f-7143-4330-8aa0-c780bf079c77" CvTextArea="584, 373, 31, 12" CvTextArgument="Inicial:" CvType="Text" DesignTimeRectangle="585, 373, 32, 14" ElementType="Text" FuzzySelectorArgument="&lt;wnd cls='Button' title='Inicial:' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='unchecked' /&gt;" Guid="9a208f52-246e-499f-b626-294b714417c5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bb52028188888ed86423f58f7015d361.jpg" xmlns="">0EL2TQuICB0WsCU3D9JBbBQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

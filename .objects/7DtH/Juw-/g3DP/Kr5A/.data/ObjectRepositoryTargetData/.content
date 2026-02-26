@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="azUYGWWZsUeh1uRyUfxMkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="88fcaf07-6858-4b9b-a1e7-00414a6d5860" CvElementArea="746, 486, 84, 28" CvTextArea="772, 493, 35, 12" CvTextArgument="Fechar" CvType="Button" DesignTimeRectangle="749, 487, 81, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Fechar' cls='Button' title='&amp;amp;Fechar' /&gt;" Guid="46111dcd-b39f-4eda-bceb-a9461e710ea5" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='DAS' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fded52768ddfd5ce4c55f311f867e1e3.jpg" xmlns="">0DWlc3YS8gkC5JiUfyDIKeA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

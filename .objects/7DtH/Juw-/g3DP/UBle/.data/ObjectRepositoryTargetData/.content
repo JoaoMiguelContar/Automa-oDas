@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5UyiSbaytE-WA2RyurgbwA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="89c2c352-74b1-458c-9e3d-9972efcd6da4" CvElementArea="792, 362, 15, 15" CvTextArea="809, 363, 59, 12" CvTextArgument="Retificadora" CvType="RadioButton" DesignTimeRectangle="792, 359, 117, 23" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Button' title='Retificadora' /&gt;" Guid="c85601c7-f2ef-4783-8584-24d9dc763687" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="89c2c352-74b1-458c-9e3d-9972efcd6da4" CvElementArea="792, 362, 15, 15" CvTextArea="809, 363, 59, 12" CvTextArgument="Retificadora" CvType="RadioButton" DesignTimeRectangle="792, 362, 76, 15" ElementType="RadioButton" FuzzySelectorArgument="&lt;wnd cls='Button' title='Retificadora' matching:title='fuzzy' fuzzylevel:title='0.0' check:fulltext='Retificadora' /&gt;" Guid="4e11bd67-cae7-476e-8f42-1635484e5fa7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="eb8cfe766c55df0bae0a197e11eea7fe.jpg" xmlns="">0brklBSEY50aTIg9NSDSAuw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

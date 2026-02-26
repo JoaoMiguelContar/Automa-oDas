@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Cd1hQYUZUUeH9pVi8mUtZw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="19c85f7d-40dc-4146-9fd7-7f7f3facc2b7" CvElementArea="281, 113, 76, 24" CvTextArea="307, 119, 22, 11" CvTextArgument="Não" CvType="Button" DesignTimeRectangle="281, 114, 75, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='7' title='&amp;amp;Não' /&gt;" Guid="dc43a3c0-466d-461b-92ad-a0011733e943" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='#32770' title='Fim da geração!' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="948cfc20106e07d2d9853080a0697c70.jpg" xmlns="">0GrwFgZ0_LUKa-_mfsPnueQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hxcbKc8_g0enRSqXaTz07w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a9b2cee5-dfd6-4848-a1a7-b2d401b0ae48" CvTextArea="5, 6, 85, 15" CvTextArgument="Fim da geração!" CvType="Text" DesignTimeRectangle="5, 6, 85, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="6eb543ee-22ab-47b9-a6dd-c52be1bfa487" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='#32770' title='Fim da geração!' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a9b2cee5-dfd6-4848-a1a7-b2d401b0ae48" CvTextArea="64, 60, 277, 13" CvTextArgument="Deseja abrir a tela de consulta de envio dos arquivos?" CvType="Text" DesignTimeRectangle="65, 59, 278, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='65535' title='Deseja abrir a tela de consulta de envio dos arquivos?' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='Deseja abrir a tela de consulta de envio dos arquivos?' /&gt;" Guid="0d79c0fe-8bf2-40b5-9974-2a59070bd223" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="89714ab130ea1251ddf584a182586a6e.jpg" xmlns="">03_r_rlkvz0KE9JiUaOuUMg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

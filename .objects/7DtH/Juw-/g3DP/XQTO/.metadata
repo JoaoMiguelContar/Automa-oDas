@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Pasta de destino",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "XQTOBNnf30CPn9cl3p-WyQ",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/XQTOBNnf30CPn9cl3p-WyQ",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/g3DPFW9oBEu7XHfNqgnLGg",
+  "Created": "2026-02-24T17:25:10.307169Z",
+  "Updated": "2026-02-24T17:25:10.307169Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

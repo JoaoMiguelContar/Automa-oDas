@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SHrwwwZN3Eq7DDvn7HCTNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="89c2c352-74b1-458c-9e3d-9972efcd6da4" CvElementArea="792, 362, 15, 15" CvTextArea="809, 363, 59, 12" CvTextArgument="Retificadora" CvType="RadioButton" DesignTimeRectangle="792, 359, 117, 23" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Button' title='Retificadora' /&gt;" Guid="430745ae-a8a8-43be-99fb-1eb622225da3" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b1bc06ecadc72b5543b458ad9ea30a56.jpg" xmlns="">0hvsWKPgOTEWg1G-QGodB6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

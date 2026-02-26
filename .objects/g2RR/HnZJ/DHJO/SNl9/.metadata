@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Senha",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "SNl9iECNDUi-3bjBlD9Ytg",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/SNl9iECNDUi-3bjBlD9Ytg",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/DHJOAEORn0qREJodDVUymw",
+  "Created": "2026-02-24T14:33:04.0769371Z",
+  "Updated": "2026-02-24T14:33:04.0769371Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

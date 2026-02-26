@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Avisos da Apuração(1)",
+  "Type": "Element",
+  "Id": "5R7Opnlt4Uu0Wyw1O8G0pw",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/5R7Opnlt4Uu0Wyw1O8G0pw",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/g3DPFW9oBEu7XHfNqgnLGg",
+  "Created": "2026-02-24T19:38:50.3772811Z",
+  "Updated": "2026-02-24T19:38:50.3772811Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

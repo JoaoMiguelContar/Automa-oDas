@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kZTeL32E0kmNE7URu_iIrQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="806b2884-548d-4038-b9e2-b6fe1606af21" CvElementArea="1015, 318, 139, 29" CvTextArea="1068, 325, 32, 12" CvTextArgument="Enviar" CvType="Button" DesignTimeRectangle="1016, 319, 136, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Enviar' cls='Button' title='En&amp;amp;viar' /&gt;" Guid="d63e37a8-27d5-4d61-abd0-15bc770091ff" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="21ba00093642f7548763fdfcd6e886d6.jpg" xmlns="">0zFKi7DXIakuRf3iX_2bmrQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YqilgM88s0-unMvr83MnPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="651e8431-9ee3-4c3d-96d0-f298da2cae05" CvElementArea="697, 45, 84, 29" CvTextArea="721, 52, 34, 12" CvTextArgument="Fechar" CvType="Button" DesignTimeRectangle="698, 46, 81, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Fechar' cls='Button' title='&amp;amp;Fechar' /&gt;" Guid="12f8d637-44d4-48b8-b787-ac1a327484e3" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Avisos da Apuração' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cf08d5c7d788cacbf5d1ccad127bf548.jpg" xmlns="">0nRT6AlnSGkOaer_91GEd7A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

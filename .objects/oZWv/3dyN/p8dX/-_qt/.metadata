@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Fim da geração!",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-_qtno_LKUyzXpvvrbajpg",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/-_qtno_LKUyzXpvvrbajpg",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/p8dXAvGEmUmEPWdLVpKKHg",
+  "Created": "2026-02-24T23:28:06.2638639Z",
+  "Updated": "2026-02-24T23:28:06.2638639Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iwHAifTQ8Uyfvidt911vAA" Reference="lYZn9UL8Z0W2VYthg3fu-g/VY2ZSZehJ0mcPgvBTftt6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b403bdd7-31cb-492b-a862-d17a2afb08ea" CvElementArea="664, 394, 65, 22" CvType="InputBox" DesignTimeRectangle="664, 395, 67, 21" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='PBEDIT190' /&gt;" Guid="8381e08e-1f4a-4029-a2be-b2f8bd648d2b" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='Apuração' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="585, 398, 28, 14" ElementType="Text" FuzzySelectorArgument="&lt;wnd cls='Button' title='Final:' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='unchecked' /&gt;" Guid="d3e0fb47-42bc-4b0b-a377-abe38e9be844" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2dcfbb07a9d1d191a48fab4741001882.jpg" xmlns="">0FGXgg9TmR0i14ouQVBKH6A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="w5348eAhdECzewHuk-wfGA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 374, 149" ElementVisibilityArgument="Interactive" Guid="5baa18c6-c78a-42d0-899d-20944de5e0ff" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='#32770' title='Fim da geração!' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f399cf8a7545f39261182e43c687a3cf.jpg" xmlns="">0lNVy2-8ymkKYK-wUeW9w_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

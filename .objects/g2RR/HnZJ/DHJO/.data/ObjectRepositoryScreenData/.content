@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="37ZUzS1qHEGNFfkI_spslw" Reference="lYZn9UL8Z0W2VYthg3fu-g/DHJOAEORn0qREJodDVUymw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" ContentHash="bc_uIAAQGUGD5Gjj1M_rTw" FilePath="C:\Contabil\contabil.exe" Reference="lYZn9UL8Z0W2VYthg3fu-g/DHJOAEORn0qREJodDVUymw" Version="V2">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.Selector>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Selector>
+      <TargetApp.Url>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Url>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZjCA_HrwQk2HYmf_hZQpHA" Reference="lYZn9UL8Z0W2VYthg3fu-g/H5esNUnVeU-9jxwEsjt0Tg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="29354074-99c4-4666-b2a5-a0f9d0c428b6" CvTextArea="25, 6, 106, 15" CvTextArgument="Avisos da Apuração" CvType="Text" DesignTimeRectangle="26, 6, 105, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="a6b045ef-2209-482e-8d01-094e55a4347a" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Avisos da Apuração' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="29354074-99c4-4666-b2a5-a0f9d0c428b6" CvElementArea="5, 3, 19, 20" CvType="Icon" DesignTimeRectangle="3, 3, 22, 22" FuzzySelectorArgument="&lt;ctrl automationid='MenuBar' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;&lt;ctrl name='Sistema' role='menu item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Sistema' /&gt;" Guid="ad6e0d95-82a1-4f34-82b1-ff5fa3ddaa56" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABqSURBVEhL7c/hCYBACIbhtmgIh2umNnQD648gYh+XZXTgA/64444Xl5MQkVTrUFoY2tft0URgaJSNXP2bK6TmC+m9H+XPVm8EvRbSez/Kn63eCEqH0McIev+v0N2JhKEKHUr7PsTMhcNyABvFFybHynzZAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="87c63e3d4ee57f4b0c6b556cc17f2904.jpg" xmlns="">0cty9XcVW7EmuiH2H6UsOFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qEkL428OBUOpkigquJ8Lvg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 0, 801, 506" ElementVisibilityArgument="Interactive" Guid="1611aefc-0dc6-4deb-be93-313befa841b6" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Avisos da Apuração' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="734b8d4ab7b5d025f25072af8457be16.jpg" xmlns="">0wSHzgdBhDkuDCmyAo3Mrxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

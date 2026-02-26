@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="35lhiE076E6lU_4hkRj7xw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b93f2080-d018-44a7-a876-973598035386" CvElementArea="930, 313, 115, 28" CvTextArea="944, 320, 86, 14" CvTextArgument="Processa período" CvType="Button" DesignTimeRectangle="931, 314, 113, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Processa período' cls='Button' title='&amp;amp;Processa período' /&gt;" Guid="c0d5f3da-ca91-4dd2-af0a-3a9c4d3c9f3b" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='Apuração' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2557dcc235c6c4c4bd3945801401ed6b.jpg" xmlns="">0jI9vw3MOKUeFvAmWdM44yg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

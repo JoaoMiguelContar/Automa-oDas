@@ -1,0 +1,14 @@
+﻿{
+  "Name": "unchecked(1)",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "cTTliZ-PZ06oERW9V-cTLQ",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/cTTliZ-PZ06oERW9V-cTLQ",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/g3DPFW9oBEu7XHfNqgnLGg",
+  "Created": "2026-02-24T14:28:51.9855948Z",
+  "Updated": "2026-02-24T14:28:51.9855948Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

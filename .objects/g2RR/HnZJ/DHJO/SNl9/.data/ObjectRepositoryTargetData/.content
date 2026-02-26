@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jE1iwu0MikK-KsRLMnRiCA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="cdbdc527-a55f-4fae-93eb-09df88760c66" CvElementArea="112, 67, 154, 20" CvType="InputBox" DesignTimeRectangle="112, 67, 155, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="be3afab2-966f-49bf-9360-0ad8a63af854" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Conectando ...' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cdbdc527-a55f-4fae-93eb-09df88760c66" CvTextArea="9, 71, 34, 12" CvTextArgument="Senha:" CvType="Text" DesignTimeRectangle="10, 71, 44, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd cls='Button' title='Senha:' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='unchecked' /&gt;" Guid="0b314e60-cc00-4720-91f6-b9d78b65d789" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2764de3b275aae30d59a95ea52c3d50b.jpg" xmlns="">0nFs-sRG0nEubiduYFLMmxA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

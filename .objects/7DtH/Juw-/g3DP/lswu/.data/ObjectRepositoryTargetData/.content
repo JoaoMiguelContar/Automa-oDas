@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="bYdT51Lu3EObTnPPUse_tQ" Reference="lYZn9UL8Z0W2VYthg3fu-g/lswupsFqj0is1Us4gqMqqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c0b4fd7f-2641-42cd-95e5-0831da6d3382" CvElementArea="598, 224, 259, 22" CvType="InputBox" DesignTimeRectangle="599, 225, 258, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="a0fb339e-79ea-4031-9e0f-ecab4238c33d" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Folha - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='Troca de empresas' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="255b4c7174988688439e2e3882b1a433.jpg" xmlns="">0SC1T3Zy4PEaHBN-1VDp_Pw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
