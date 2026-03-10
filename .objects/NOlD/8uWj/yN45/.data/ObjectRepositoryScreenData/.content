@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="wPAxbwjh_0md3ZWfSYf32w" Reference="lYZn9UL8Z0W2VYthg3fu-g/yN45ZyrzWE-i9XKU-s0CHA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1616, 876" ContentHash="WpAGv0xLKEGONIYb258h1g" FilePath="C:\Contabil\contabil.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABYSURBVFhH7ZHBCQAgDAPdwjE7k5PWl1AkIBaKPi5wr5ZwkDa6+UsQQOB/gWxUlwKBMoEV1RlBICWg/nZW1C3CBEzABEzABEeBSCaqJ4LAlUAFCCDwWMB8AjFehnVKdvg5AAAAAElFTkSuQmCC" Reference="lYZn9UL8Z0W2VYthg3fu-g/yN45ZyrzWE-i9XKU-s0CHA" Selector="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal*' /&gt;" Version="V2">
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="18cafb1a6d3b83e15e01398181a31590.jpg" xmlns="">0Nxu4E7LfIUCTd4XN3wgmGA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

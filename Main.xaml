@@ -1,4 +1,4 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
       <x:String>System.Activities</x:String>
@@ -47,6 +47,10 @@
       <x:String>UiPath.CV</x:String>
       <x:String>UiPath.CV.Activities</x:String>
       <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -112,6 +116,16 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
       <AssemblyReference>UiPath.CV</AssemblyReference>
       <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
@@ -120,32 +134,71 @@
       <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1241,8060" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="971,8246" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
-      <Variable x:TypeArguments="x:String" Name="texto" />
-      <Variable x:TypeArguments="s:String[]" Name="linhas" />
+      <Variable x:TypeArguments="x:String" Name="variable2" />
+      <Variable x:TypeArguments="x:String" Name="arquivoCSV" />
+      <Variable x:TypeArguments="x:String" Name="ultimaPastaDia" />
+      <Variable x:TypeArguments="x:String" Name="ultimaPastaMes" />
+      <Variable x:TypeArguments="x:String" Name="pastaRaiz" />
+      <Variable x:TypeArguments="sd2:DataTable" Name="dtEmpresas" />
+      <Variable x:TypeArguments="x:Int32" Name="índice">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">ForEachRow_1</x:String>
+            <x:String x:Key="SourcePropertyName">CurrentIndex</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:ReadTextFile FileName="{x:Null}" Content="[texto]" DisplayName="Read Text File" File="[UiPath.Platform.ResourceHandling.LocalResource.FromPath(&quot;Z:\Documentos\Setor Fiscal\Automações\AutomaçãoDas&quot;)]" sap:VirtualizedContainerService.HintSize="524,124" sap2010:WorkflowViewState.IdRef="ReadTextFile_1" />
-    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="524,149" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+    <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="524,242" sap2010:WorkflowViewState.IdRef="MultipleAssign_3">
       <ui:MultipleAssign.AssignOperations>
         <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
-          <ui:AssignOperation sap:VirtualizedContainerService.HintSize="334,25" sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
             <ui:AssignOperation.To>
-              <OutArgument x:TypeArguments="s:String[]">[linhas]</OutArgument>
+              <OutArgument x:TypeArguments="x:String">[pastaRaiz]</OutArgument>
             </ui:AssignOperation.To>
             <ui:AssignOperation.Value>
-              <InArgument x:TypeArguments="s:String[]">[texto.Split({Environment.NewLine}, StringSplitOptions.RemoveEmptyEntries)]</InArgument>
+              <InArgument x:TypeArguments="x:String">Z:\Documentos\_automacoes\setor_fiscal\automacao_das\servico</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_9">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[ultimaPastaMes]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[Directory.GetDirectories(pastaRaiz).OrderByDescending(Function(d) d).First]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_10">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[ultimaPastaDia]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[Directory.GetDirectories(ultimaPastaMes).OrderByDescending(Function(d) d).First]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_11">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[arquivoCSV]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[Directory.GetFiles(ultimaPastaDia,"sequencia_com_movimento.csv").First]</InArgument>
             </ui:AssignOperation.Value>
           </ui:AssignOperation>
         </scg:List>
       </ui:MultipleAssign.AssignOperations>
     </ui:MultipleAssign>
-    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Browser" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,861" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="278e00e3-88eb-44c1-8463-1bfc11550c18" Version="V2">
+    <ui:ReadCsvFile PathResource="{x:Null}" DataTable="[dtEmpresas]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="Read CSV" FilePath="[arquivoCSV]" sap:VirtualizedContainerService.HintSize="524,170" sap2010:WorkflowViewState.IdRef="ReadCsvFile_1" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Browser" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,809" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="278e00e3-88eb-44c1-8463-1bfc11550c18" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
@@ -159,10 +212,10 @@
             </sap:WorkflowViewStateService.ViewState>
             <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Senha'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="278e00e3-88eb-44c1-8463-1bfc11550c18" Text="1234" Version="V5">
               <uix:NTypeInto.Target>
-                <uix:TargetAnchorable CVScreenId="cdbdc527-a55f-4fae-93eb-09df88760c66" ContentHash="jE1iwu0MikK-KsRLMnRiCA" CvElementArea="112, 67, 154, 20" CvType="InputBox" DesignTimeRectangle="112, 67, 155, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="be3afab2-966f-49bf-9360-0ad8a63af854" InformativeScreenshot="2764de3b275aae30d59a95ea52c3d50b.jpg" IsResponsive="True" Reference="lYZn9UL8Z0W2VYthg3fu-g/SNl9iECNDUi-3bjBlD9Ytg" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Conectando ...' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                <uix:TargetAnchorable CVScreenId="95340b16-002a-4d4f-bd5d-0c4a773133be" CvElementArea="113, 67, 154, 20" CvType="InputBox" DesignTimeRectangle="112, 67, 155, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="785275dd-2aeb-4e73-847e-4ca6cc4ac750" InformativeScreenshot="b0fe08ac01ebf51bb0f1a46515589fa5.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Conectando ...' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
-                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                      <uix:Target CVScreenId="cdbdc527-a55f-4fae-93eb-09df88760c66" CvTextArea="9, 71, 34, 12" CvTextArgument="Senha:" CvType="Text" DesignTimeRectangle="10, 71, 44, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd cls='Button' title='Senha:' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='unchecked' /&gt;" Guid="0b314e60-cc00-4720-91f6-b9d78b65d789" SearchSteps="FuzzySelector, CV" />
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="95340b16-002a-4d4f-bd5d-0c4a773133be" CvTextArea="9, 71, 35, 13" CvTextArgument="Senha:" CvType="Text" DesignTimeRectangle="10, 71, 44, 15" ElementType="Text" FuzzySelectorArgument="&lt;wnd cls='Button' title='Senha:' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='unchecked' /&gt;" Guid="7846fdf0-f872-4cb2-882d-1a64dbde9d85" SearchSteps="FuzzySelector, CV" />
                     </scg:List>
                   </uix:TargetAnchorable.Anchors>
                 </uix:TargetAnchorable>
@@ -180,42 +233,73 @@
         </ActivityFunc>
       </uix:NApplicationCard.OCREngine>
       <uix:NApplicationCard.TargetApp>
-        <uix:TargetApp Area="0, 0, 0, 0" ContentHash="37ZUzS1qHEGNFfkI_spslw" FilePath="C:\Contabil\contabil.exe" Reference="lYZn9UL8Z0W2VYthg3fu-g/DHJOAEORn0qREJodDVUymw" Version="V2">
-          <uix:TargetApp.Arguments>
-            <InArgument x:TypeArguments="x:String" />
-          </uix:TargetApp.Arguments>
-          <uix:TargetApp.Selector>
-            <InArgument x:TypeArguments="x:String" />
-          </uix:TargetApp.Selector>
-          <uix:TargetApp.Url>
-            <InArgument x:TypeArguments="x:String" />
-          </uix:TargetApp.Url>
-          <uix:TargetApp.WorkingDirectory>
-            <InArgument x:TypeArguments="x:String" />
-          </uix:TargetApp.WorkingDirectory>
-        </uix:TargetApp>
+        <uix:TargetApp Area="645, 369, 309, 162" ContentHash="9OULGsa-RkmXnFA1ZBzSRw" FilePath="C:\Contabil\contabil.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACdSURBVFhH7ZPBCYAwDEUdqhs4jHe9O5BLeHIIwR0cofKFLzkkh1akBvLhQfmF5EFp1y8ptyQEQuD/Am+jzZT4EtDuNWS0e0kI+BKoiTZT4kvgOPc8b9MNzozVI9pMSZEAFrDHmbF6hL1FkcC4Dk8vF1k9wt7C1xPURJsp8SXQ/AmwgD3OjNUj7C2KBOIX1ESbKfm/wNeEQAg0Fkj5AtJAPI+wqEu7AAAAAElFTkSuQmCC" InformativeScreenshot="0Ug6SJGvHwkC3K91HzBYSYw" Reference="lYZn9UL8Z0W2VYthg3fu-g/KGrTcXB0BkCEoGrIm7-CqA" Selector="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Conectando ...' /&gt;" Version="V2" />
       </uix:NApplicationCard.TargetApp>
     </uix:NApplicationCard>
     <Delay Duration="00:01:00" sap:VirtualizedContainerService.HintSize="524,123" sap2010:WorkflowViewState.IdRef="Delay_2" />
-    <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="524,6780" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[linhas]">
-      <ui:ForEach.Body>
-        <ActivityAction x:TypeArguments="x:String">
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="[índice]" DataTable="[dtEmpresas]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="524,6879" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+      <ui:ForEachRow.Body>
+        <ActivityAction x:TypeArguments="sd2:DataRow">
           <ActivityAction.Argument>
-            <DelegateInArgument x:TypeArguments="x:String" Name="currentText" />
+            <DelegateInArgument x:TypeArguments="sd2:DataRow" Name="CurrentRow" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Corpo" sap:VirtualizedContainerService.HintSize="522,6658" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Corpo" sap:VirtualizedContainerService.HintSize="522,6706" sap2010:WorkflowViewState.IdRef="Sequence_9">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="id" />
+              <Variable x:TypeArguments="x:String" Name="razaoSocial" />
+              <Variable x:TypeArguments="x:String" Name="cnpj" />
+              <Variable x:TypeArguments="x:String" Name="tipo" />
+            </Sequence.Variables>
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Domínio Folha - Versão 10.6A-01 - 09" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,6598" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Version="V2">
+            <ui:MultipleAssign DisplayName="Multiple Assign" sap:VirtualizedContainerService.HintSize="488,242" sap2010:WorkflowViewState.IdRef="MultipleAssign_4">
+              <ui:MultipleAssign.AssignOperations>
+                <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_12">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[id]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[CurrentRow("id").ToString.Split(","c)(0)]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_13">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[cnpj]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[CurrentRow("id").ToString.Split(","c)(2).Trim]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_14">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[razaoSocial]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[CurrentRow("id").ToString.Split(","c)(1).Trim]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_15">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[tipo]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String">[CurrentRow("id").ToString.Split(","c)(3).Trim]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                </scg:List>
+              </ui:MultipleAssign.AssignOperations>
+            </ui:MultipleAssign>
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Domínio Folha - Versão 10.6A-01 - 09" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,6404" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Version="V2">
               <uix:NApplicationCard.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="486,6352" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="486,6158" sap2010:WorkflowViewState.IdRef="Sequence_3">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="x:String" Name="variable1" />
                       <Variable x:TypeArguments="x:String" Name="janelaexiste" />
@@ -226,7 +310,7 @@
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                     <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,257" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Shortcuts="[d(hk)][k(F8)][u(hk)]" Version="V5" />
-                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'unchecked'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Text="[currentText]" Version="V5">
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'unchecked'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Text="[id]" Version="V5">
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable CVScreenId="c0b4fd7f-2641-42cd-95e5-0831da6d3382" ContentHash="bYdT51Lu3EObTnPPUse_tQ" CvElementArea="598, 224, 259, 22" CvType="InputBox" DesignTimeRectangle="599, 225, 258, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Edit' /&gt;" Guid="a0fb339e-79ea-4031-9e0f-ecab4238c33d" InformativeScreenshot="255b4c7174988688439e2e3882b1a433.jpg" Reference="lYZn9UL8Z0W2VYthg3fu-g/lswupsFqj0is1Us4gqMqqg" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Folha - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='Troca de empresas' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                       </uix:NTypeInto.Target>
@@ -335,16 +419,6 @@
                           </uix:TargetAnchorable.PointOffset>
                         </uix:TargetAnchorable>
                       </uix:NTypeInto.Target>
-                      <uix:NTypeInto.VerifyOptions>
-                        <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
-                          <uix:VerifyExecutionTypeIntoOptions.Retry>
-                            <InArgument x:TypeArguments="x:Boolean" />
-                          </uix:VerifyExecutionTypeIntoOptions.Retry>
-                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
-                            <InArgument x:TypeArguments="x:Double" />
-                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
-                        </uix:VerifyExecutionTypeIntoOptions>
-                      </uix:NTypeInto.VerifyOptions>
                     </uix:NTypeInto>
                     <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_11" />
                     <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Pasta de destino'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="SameAsCard" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Text="Z:\Documentos\Setor Fiscal\Automações\AutomaçãoDas\relatorios" Version="V5">
@@ -360,29 +434,8 @@
                           </uix:TargetAnchorable.PointOffset>
                         </uix:TargetAnchorable>
                       </uix:NTypeInto.Target>
-                      <uix:NTypeInto.VerifyOptions>
-                        <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
-                          <uix:VerifyExecutionTypeIntoOptions.Retry>
-                            <InArgument x:TypeArguments="x:Boolean" />
-                          </uix:VerifyExecutionTypeIntoOptions.Retry>
-                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
-                            <InArgument x:TypeArguments="x:Double" />
-                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
-                        </uix:VerifyExecutionTypeIntoOptions>
-                      </uix:NTypeInto.VerifyOptions>
                     </uix:NTypeInto>
                     <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_12" />
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Retificadora'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Version="V5">
-                      <uix:NClick.Target>
-                        <uix:TargetAnchorable CVScreenId="89c2c352-74b1-458c-9e3d-9972efcd6da4" ContentHash="5UyiSbaytE-WA2RyurgbwA" CvElementArea="792, 362, 15, 15" CvTextArea="809, 363, 59, 12" CvTextArgument="Retificadora" CvType="RadioButton" DesignTimeRectangle="792, 359, 117, 23" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Button' title='Retificadora' /&gt;" Guid="c85601c7-f2ef-4783-8584-24d9dc763687" InformativeScreenshot="eb8cfe766c55df0bae0a197e11eea7fe.jpg" Reference="lYZn9UL8Z0W2VYthg3fu-g/UBle2J4W4k6TmOl_jTd6Ow" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
-                          <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                              <uix:Target CVScreenId="89c2c352-74b1-458c-9e3d-9972efcd6da4" CvElementArea="792, 362, 15, 15" CvTextArea="809, 363, 59, 12" CvTextArgument="Retificadora" CvType="RadioButton" DesignTimeRectangle="792, 362, 76, 15" ElementType="RadioButton" FuzzySelectorArgument="&lt;wnd cls='Button' title='Retificadora' matching:title='fuzzy' fuzzylevel:title='0.0' check:fulltext='Retificadora' /&gt;" Guid="4e11bd67-cae7-476e-8f42-1635484e5fa7" SearchSteps="FuzzySelector, CV" />
-                            </scg:List>
-                          </uix:TargetAnchorable.Anchors>
-                        </uix:TargetAnchorable>
-                      </uix:NClick.Target>
-                    </uix:NClick>
                     <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'enviar guia'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ebe4e2c0-2de4-41f7-86a0-5334519c0bd2" Version="V5">
                       <uix:NClick.Target>
                         <uix:TargetAnchorable CVScreenId="806b2884-548d-4038-b9e2-b6fe1606af21" ContentHash="kZTeL32E0kmNE7URu_iIrQ" CvElementArea="1015, 318, 139, 29" CvTextArea="1068, 325, 32, 12" CvTextArgument="Enviar" CvType="Button" DesignTimeRectangle="1016, 319, 136, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Enviar' cls='Button' title='En&amp;amp;viar' /&gt;" Guid="d63e37a8-27d5-4d61-abd0-15bc770091ff" InformativeScreenshot="21ba00093642f7548763fdfcd6e886d6.jpg" Reference="lYZn9UL8Z0W2VYthg3fu-g/hkU3htW-zkuszeOfzTxHJA" ScopeSelectorArgument="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;&lt;wnd cls='FNWND*' title='DAS - API Integra Contador - Envio de Arquivos' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
@@ -445,10 +498,7 @@
                 </ActivityFunc>
               </uix:NApplicationCard.OCREngine>
               <uix:NApplicationCard.TargetApp>
-                <uix:TargetApp Area="-8, -8, 1616, 876" ContentHash="k2MNWb9py0eEUStU6hpHLQ" FilePath="C:\Contabil\contabil.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABYSURBVFhH7ZHBCQAgDAPdwjE7k5PWl1AkIBaKPi5wr5ZwkDa6+UsQQOB/gWxUlwKBMoEV1RlBICWg/nZW1C3CBEzABEzABEeBSCaqJ4LAlUAFCCDwWMB8AjFehnVKdvg5AAAAAElFTkSuQmCC" InformativeScreenshot="e2b421ccaefbceb4006c96a548813a37.jpg" Reference="lYZn9UL8Z0W2VYthg3fu-g/p8dXAvGEmUmEPWdLVpKKHg" Selector="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal  - Versão: 10.6A-01 - 09' /&gt;" Version="V2">
-                  <uix:TargetApp.Arguments>
-                    <InArgument x:TypeArguments="x:String" />
-                  </uix:TargetApp.Arguments>
+                <uix:TargetApp Area="-8, -8, 1616, 876" ContentHash="wPAxbwjh_0md3ZWfSYf32w" FilePath="C:\Contabil\contabil.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABYSURBVFhH7ZHBCQAgDAPdwjE7k5PWl1AkIBaKPi5wr5ZwkDa6+UsQQOB/gWxUlwKBMoEV1RlBICWg/nZW1C3CBEzABEzABEeBSCaqJ4LAlUAFCCDwWMB8AjFehnVKdvg5AAAAAElFTkSuQmCC" InformativeScreenshot="0Nxu4E7LfIUCTd4XN3wgmGA" Reference="lYZn9UL8Z0W2VYthg3fu-g/yN45ZyrzWE-i9XKU-s0CHA" Selector="&lt;wnd app='contabil.exe' cls='FNWND*' title='Domínio Escrita Fiscal*' /&gt;" Version="V2">
                   <uix:TargetApp.WorkingDirectory>
                     <InArgument x:TypeArguments="x:String" />
                   </uix:TargetApp.WorkingDirectory>
@@ -457,7 +507,13 @@
             </uix:NApplicationCard>
           </Sequence>
         </ActivityAction>
-      </ui:ForEach.Body>
-    </ui:ForEach>
+      </ui:ForEachRow.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:ForEachRow>
   </Sequence>
 </Activity>

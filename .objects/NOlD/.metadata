@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Domínio Folha - Versão 10.6A-01 - 09(2)",
+  "Type": "App",
+  "Id": "NOlDTDSizkSKeqcOmBCgmA",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/NOlDTDSizkSKeqcOmBCgmA",
+  "Created": "2026-03-09T19:14:55.8654059Z",
+  "Updated": "2026-03-09T19:14:55.8654059Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

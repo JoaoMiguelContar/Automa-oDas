@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Domínio Folha - Versão 10.6A-01 - 09",
+  "Type": "Screen",
+  "Id": "yN45ZyrzWE-i9XKU-s0CHA",
+  "Reference": "lYZn9UL8Z0W2VYthg3fu-g/yN45ZyrzWE-i9XKU-s0CHA",
+  "ParentRef": "lYZn9UL8Z0W2VYthg3fu-g/8uWj6CyU8UuG0FTi2X9v6A",
+  "Created": "2026-03-09T19:14:55.8895522Z",
+  "Updated": "2026-03-09T19:14:55.8895522Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.26.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

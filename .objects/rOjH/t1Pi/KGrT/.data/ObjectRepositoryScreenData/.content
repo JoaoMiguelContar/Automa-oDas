@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="9OULGsa-RkmXnFA1ZBzSRw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="645, 369, 309, 162" FilePath="C:\Contabil\contabil.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACdSURBVFhH7ZPBCYAwDEUdqhs4jHe9O5BLeHIIwR0cofKFLzkkh1akBvLhQfmF5EFp1y8ptyQEQuD/Am+jzZT4EtDuNWS0e0kI+BKoiTZT4kvgOPc8b9MNzozVI9pMSZEAFrDHmbF6hL1FkcC4Dk8vF1k9wt7C1xPURJsp8SXQ/AmwgD3OjNUj7C2KBOIX1ESbKfm/wNeEQAg0Fkj5AtJAPI+wqEu7AAAAAElFTkSuQmCC" Selector="&lt;wnd app='contabil.exe' cls='FNWNS*' title='Conectando ...' /&gt;" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="c9c64d974ca307dc130069e7ff73eaa8.jpg" xmlns="">0Ug6SJGvHwkC3K91HzBYSYw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>
